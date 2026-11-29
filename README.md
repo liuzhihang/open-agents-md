@@ -1,8 +1,5 @@
 <h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/wordmark-dark.svg">
-    <img src="assets/readme/wordmark-light.svg" width="230" alt="Agents">
-  </picture>
+  <a href="https://github.com/liuzhihang/open-agents-md/tree/main"><img src="assets/readme/robot.png" width="64" height="64" align="absmiddle" alt=""> open-agents-md</a>
 </h1>
 
 <p align="center">Ready-to-use project instructions for Codex and Gemini CLI.</p>
