@@ -43,19 +43,12 @@ Select a name to read the English profile. Expand a prompt in the Install column
 [Preview the English profile](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md)
 
 ```text
-Install this profile in my current project.
-Use the repository and file below on main.
-https://github.com/liuzhihang/open-agents-md
-profiles/andrej-karpathy/en/AGENTS.md
-
-Use the active project instruction file.
-Codex defaults to AGENTS.md.
-Gemini CLI defaults to GEMINI.md.
-If missing, copy the whole file.
-If present, review the diff and add only
-missing rules that fit. Keep commands,
-constraints and source notices. Report
-the edited path and any conflicts.
+Install this profile in the current project’s instruction file
+(Codex defaults to AGENTS.md, Gemini CLI to GEMINI.md).
+https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md
+Copy it in full for a new file, or review the diff before merging
+only missing, compatible rules into an existing file, preserving
+project commands, constraints and source notices.
 ```
 
 </details>
@@ -79,19 +72,12 @@ the edited path and any conflicts.
 [Preview the English profile](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md)
 
 ```text
-Install this profile in my current project.
-Use the repository and file below on main.
-https://github.com/liuzhihang/open-agents-md
-profiles/philipp-schmid/en/AGENTS.md
-
-Use the active project instruction file.
-Codex defaults to AGENTS.md.
-Gemini CLI defaults to GEMINI.md.
-If missing, copy the whole file.
-If present, review the diff and add only
-missing rules that fit. Keep commands,
-constraints and source notices. Report
-the edited path and any conflicts.
+Install this profile in the current project’s instruction file
+(Codex defaults to AGENTS.md, Gemini CLI to GEMINI.md).
+https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md
+Copy it in full for a new file, or review the diff before merging
+only missing, compatible rules into an existing file, preserving
+project commands, constraints and source notices.
 ```
 
 </details>

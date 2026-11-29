@@ -43,17 +43,9 @@
 [预览中文配置](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/zh-CN/AGENTS.md)
 
 ```text
-把下面仓库 main 分支里的文件装到当前项目。
-https://github.com/liuzhihang/open-agents-md
-profiles/andrej-karpathy/zh-CN/AGENTS.md
-
-使用当前客户端的项目指令文件。
-Codex 默认使用 AGENTS.md。
-Gemini CLI 默认使用 GEMINI.md。
-文件不存在就完整复制。已有文件先看差异，
-只合并缺少且不冲突的规则。保留项目命令、
-约束和来源声明。告诉我改了哪个文件，
-以及遇到的冲突。
+请将这份配置安装到当前项目的指令文件（Codex 默认 AGENTS.md，Gemini CLI 默认 GEMINI.md）。
+https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/zh-CN/AGENTS.md
+新建文件时完整复制，已有配置先看 diff，再合并缺少且不冲突的规则，保留项目命令、约束和来源声明。
 ```
 
 </details>
@@ -77,17 +69,9 @@ Gemini CLI 默认使用 GEMINI.md。
 [预览中文配置](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/zh-CN/AGENTS.md)
 
 ```text
-把下面仓库 main 分支里的文件装到当前项目。
-https://github.com/liuzhihang/open-agents-md
-profiles/philipp-schmid/zh-CN/AGENTS.md
-
-使用当前客户端的项目指令文件。
-Codex 默认使用 AGENTS.md。
-Gemini CLI 默认使用 GEMINI.md。
-文件不存在就完整复制。已有文件先看差异，
-只合并缺少且不冲突的规则。保留项目命令、
-约束和来源声明。告诉我改了哪个文件，
-以及遇到的冲突。
+请将这份配置安装到当前项目的指令文件（Codex 默认 AGENTS.md，Gemini CLI 默认 GEMINI.md）。
+https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/zh-CN/AGENTS.md
+新建文件时完整复制，已有配置先看 diff，再合并缺少且不冲突的规则，保留项目命令、约束和来源声明。
 ```
 
 </details>
