@@ -68,7 +68,7 @@
 说明改了什么、哪些检查通过、哪些没验证。演示不代替验证。
 
 <!--
-正文沿用[早期中文版](https://github.com/liuzhihang/karpathy-agents-md/blob/396921a95c48ef0071f09e22482fe1414030d552/zh-CN/AGENTS.md)。承自 Multica 的内容按[上游 README](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#L169-L171) 声明使用 MIT。本独立版本为这些内容保留下列许可文本。
+以下 MIT 声明适用于改编自 [Multica 准则](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#license) 的内容。
 
 MIT License
 

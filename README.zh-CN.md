@@ -1,18 +1,32 @@
-<h1 align="center"><img src="assets/readme/mark.png" alt="" width="52" height="52" align="absmiddle">&nbsp; open-agents-md</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/wordmark-dark.svg">
+    <img src="assets/readme/wordmark-light.svg" width="230" alt="Agents">
+  </picture>
+</h1>
+
+<p align="center">适用于 Codex 和 Gemini CLI 的项目指令，选一份即可使用。</p>
 
 <p align="center">
-  <a href="README.md"><img src="assets/readme/english.png" alt="English README" width="97" height="28"></a>
-  <a href="README.zh-CN.md"><img src="assets/readme/zh-cn.png" alt="简体中文 README" width="109" height="28"></a>
+  <a href="README.md"><img alt="English README" src="https://img.shields.io/badge/English-455468?style=flat-square"></a>
+  <a href="README.zh-CN.md"><img alt="简体中文 README" src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-455468?style=flat-square"></a>
+  <a href="https://x.com/liuzhihangs"><img alt="X · @liuzhihangs" src="https://img.shields.io/badge/%40liuzhihangs-24292F?style=flat-square&amp;logo=x&amp;logoColor=white"></a>
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-755338?style=flat-square"></a>
 </p>
 
-<p align="center"><strong>两套可直接复制到 Codex 或 Gemini CLI 项目里的指令。</strong></p>
+## 配置目录
 
-## 快速开始
+| 配置与适用场景 | 配置地址 | 核心内容 | 适用 Agent | 安装指南 |
+| --- | --- | --- | --- | --- |
+| **Andrej Karpathy**<br>修 Bug、加小功能 | [中文][k-zh] · [EN][k-en] | 说清假设，选简单实现，只改相关代码，按验收条件验证结果。 | Codex<br>Gemini CLI | [查看](#install-karpathy) |
+| **Philipp Schmid**<br>多阶段任务、界面验收 | [中文][s-zh] · [EN][s-en] | 按需读资料，每条规则只写一次，检查实际渲染，交接已核实的决定和文件路径。 | Codex<br>Gemini CLI | [查看](#install-schmid) |
 
-在目标项目里打开 Codex 或 Gemini CLI，展开想用的配置，把提示词复制到会话里。
+## 安装到项目
+
+在目标项目里打开 Agent，展开所选配置，把提示词复制到会话里。
 
 <details>
-<summary><strong>Karpathy · 安装编码行为准则</strong></summary>
+<summary><a name="install-karpathy"></a><strong>Karpathy · 编码行为准则</strong></summary>
 
 ```text
 请把附件或以下链接中的 Karpathy 中文配置安装到当前项目：
@@ -25,7 +39,7 @@ https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej
 </details>
 
 <details>
-<summary><strong>Schmid · 安装上下文管理准则</strong></summary>
+<summary><a name="install-schmid"></a><strong>Schmid · 上下文管理准则</strong></summary>
 
 ```text
 请把附件或以下链接中的 Schmid 中文配置安装到当前项目：
@@ -37,44 +51,33 @@ https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philip
 
 </details>
 
-## 选哪套配置？
-
-| Andrej Karpathy · 代码怎么改 | Philipp Schmid · 上下文怎么留 |
-| --- | --- |
-| 动手前说清关键假设。 | 按任务需要查资料。 |
-| 选能解决问题的最简单实现。 | 每条规则只在一处维护。 |
-| 控制修改范围，保留已有改动。 | 打开渲染结果，检查布局或动效。 |
-| 先复现 Bug，修复后重跑失败用例。 | 交接目标、已验证的决定和文件路径。 |
-| [Karpathy 中文原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md) · [English](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md) | [Schmid 中文原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md) · [English](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md) |
-
-在 GitHub 预览中文配置 · [Karpathy](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/zh-CN/AGENTS.md) · [Schmid](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/zh-CN/AGENTS.md)
-
-## 项目用法
-
-- **Codex** 默认读取 `AGENTS.md`。同目录有非空的 `AGENTS.override.md` 时优先读取它。安装后在项目里开新会话，询问加载了哪些指令文件。[Codex 文档](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
-- **Gemini CLI** 默认读取 `GEMINI.md`。若项目另有配置，沿用其文件名。依次运行 `/memory reload` 和 `/memory show` 检查载入内容。[Gemini CLI 文档](https://geminicli.com/docs/cli/gemini-md/)
-
-手动安装时，将配置原文保存到项目根目录。已有指令文件先看 diff，只合并需要的规则。离线时，把下载的文件和提示词一起发给客户端。
-
-## 来源与原图
-
-**Karpathy** 的四条原则来自 Multica 对 Karpathy 观察的整理。这里保留旧仓库的双语正文和适用的 MIT 声明。
-
-[Karpathy 的 X 原帖](https://x.com/karpathy/status/2015883857489522876) · [Multica 准则](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#license) · [旧仓库双语版](https://github.com/liuzhihang/karpathy-agents-md/tree/396921a95c48ef0071f09e22482fe1414030d552)
-
-**Schmid** 根据 Philipp 的个人文章独立改编。按文中的分法，个人习惯放个人设置，测试命令放项目，工具参数写在接口里。Codila 的图是另一份汇编。本模板与 Philipp 的原始 `GEMINI.md` 有别，也不代表 Google 官方。
-
-[Philipp 原文](https://www.philschmid.de/gemini-4-neon-context-engineering) · [Codila 的 X 原帖](https://x.com/0xCodila/status/2126739772580208948) · [查看高清原图](https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig)
-
 <details>
-<summary>展开查看 Codila 的参考图</summary>
+<summary>手动配置 Codex 或 Gemini CLI</summary>
 
-<a href="https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=small" width="280" alt="Codila 汇编的资料图，包含上下文建议、模型笔记和 Skills"></a>
+从表中下载一份 Markdown 文件。项目已有指令时，先看 diff，只合并需要的规则，保留原有命令和约束。
+
+- **Codex** 默认读取项目根目录的 `AGENTS.md`。同目录有非空的 `AGENTS.override.md` 时优先读取它。修改后新开会话。[Codex 文档](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- **Gemini CLI** 默认读取 `GEMINI.md`。项目自定义了文件名时，沿用已有设置。依次运行 `/memory reload` 和 `/memory show` 可查看已加载的指令。[Gemini CLI 文档](https://geminicli.com/docs/cli/gemini-md/)
 
 </details>
 
-## 验证情况
+## 来源
 
-Codex CLI 0.172.0 的新会话已验证四份配置都能加载。中文提示词也已在 Codex 中验证新建和合并两种情况。Gemini CLI 的用法依据官方文档，尚未做客户端实测。小改动与页面渲染的对照结果见[首版实测记录](https://github.com/liuzhihang/open-agents-md/blob/d1700e2e097018d5abea049ec7b197b574f2312c/README.zh-CN.md#验证情况)。
+- **Karpathy** 的四条原则由 Multica 根据 Karpathy 对 AI 编码的观察整理。中英文配置都保留了适用的 MIT 声明。[Karpathy 的 X 原帖](https://x.com/karpathy/status/2015883857489522876) · [Multica 准则](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#license)
+- **Schmid** 配置独立改编自 Philipp 的个人文章。他把个人习惯放在用户设置里，项目命令留在仓库，参数约束写进工具接口。文章中可读到他自己的 `GEMINI.md` 片段。本配置未经 Google 官方背书。[Philipp 原文](https://www.philschmid.de/gemini-4-neon-context-engineering)
 
-本仓库自有内容的许可待定。
+<details>
+<summary>Codila 的参考图与 X 原帖</summary>
+
+Codila 将多份资料汇编成了这张图。[X 原帖](https://x.com/0xCodila/status/2126739772580208948) · [查看高清原图](https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig)
+
+<a href="https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=small" width="280" alt="Codila 的资料汇编图，包含上下文规则、模型笔记和 Skills"></a>
+
+</details>
+
+本仓库的原创内容采用 [MIT 许可证](LICENSE)。所引用的文章与图片各自沿用原许可条件。
+
+[k-en]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md
+[k-zh]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md
+[s-en]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md
+[s-zh]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md

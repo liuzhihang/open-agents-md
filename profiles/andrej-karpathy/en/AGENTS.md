@@ -68,7 +68,7 @@ Run required checks and verify behavior against the acceptance criteria. Without
 Report what changed, what passed, and what remains unverified. A demo does not replace verification.
 
 <!--
-The body comes from the [earlier English edition](https://github.com/liuzhihang/karpathy-agents-md/blob/396921a95c48ef0071f09e22482fe1414030d552/en/AGENTS.md). For material from Multica, the [upstream README](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#L169-L171) declares MIT. This independent edition carries the following notice for that material.
+The following MIT notice applies to material adapted from [Multica’s guidelines](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#license).
 
 MIT License
 

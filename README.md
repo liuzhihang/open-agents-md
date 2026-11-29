@@ -1,18 +1,32 @@
-<h1 align="center"><img src="assets/readme/mark.png" alt="" width="52" height="52" align="absmiddle">&nbsp; open-agents-md</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/wordmark-dark.svg">
+    <img src="assets/readme/wordmark-light.svg" width="230" alt="Agents">
+  </picture>
+</h1>
+
+<p align="center">Ready-to-use project instructions for Codex and Gemini CLI.</p>
 
 <p align="center">
-  <a href="README.md"><img src="assets/readme/english.png" alt="English README" width="97" height="28"></a>
-  <a href="README.zh-CN.md"><img src="assets/readme/zh-cn.png" alt="简体中文 README" width="109" height="28"></a>
+  <a href="README.md"><img alt="English README" src="https://img.shields.io/badge/English-455468?style=flat-square"></a>
+  <a href="README.zh-CN.md"><img alt="简体中文 README" src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-455468?style=flat-square"></a>
+  <a href="https://x.com/liuzhihangs"><img alt="X · @liuzhihangs" src="https://img.shields.io/badge/%40liuzhihangs-24292F?style=flat-square&amp;logo=x&amp;logoColor=white"></a>
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-755338?style=flat-square"></a>
 </p>
 
-<p align="center"><strong>Project instructions for Codex and Gemini CLI, ready to copy.</strong></p>
+## Profile directory
 
-## Quick start
+| Profile & use case | Markdown | Core rules | Agents | Install |
+| --- | --- | --- | --- | --- |
+| **Andrej Karpathy**<br>Bug fixes and small features | [EN][k-en] · [中文][k-zh] | State assumptions, choose the simplest fix, limit the diff, and verify the result. | Codex<br>Gemini CLI | [Guide](#install-karpathy) |
+| **Philipp Schmid**<br>Multi-stage work and UI reviews | [EN][s-en] · [中文][s-zh] | Read on demand, keep one copy of each rule, inspect the render, and hand off verified decisions and file paths. | Codex<br>Gemini CLI | [Guide](#install-schmid) |
 
-Open your project in Codex or Gemini CLI. Expand one profile below and paste its prompt into the session.
+## Install a profile
+
+Open the target project in your agent. Expand one guide and paste the prompt into your session.
 
 <details>
-<summary><strong>Karpathy · Install coding guidelines</strong></summary>
+<summary><a name="install-karpathy"></a><strong>Karpathy · Coding guidelines</strong></summary>
 
 ```text
 Install the English Karpathy profile in this project from the attached file or this URL:
@@ -25,7 +39,7 @@ Keep project commands, constraints, and source notices. Report the changed path 
 </details>
 
 <details>
-<summary><strong>Schmid · Install context guidelines</strong></summary>
+<summary><a name="install-schmid"></a><strong>Schmid · Context management</strong></summary>
 
 ```text
 Install the English Schmid profile in this project from the attached file or this URL:
@@ -37,44 +51,33 @@ Keep project commands, constraints, and source notices. Report the changed path 
 
 </details>
 
-## Which profile fits?
-
-| Andrej Karpathy · Code changes | Philipp Schmid · Context |
-| --- | --- |
-| State assumptions before editing. | Read references when the task needs them. |
-| Use the simplest solution that works. | Maintain each rule in one place. |
-| Limit the diff and preserve existing edits. | Open the render and inspect the layout or motion. |
-| Reproduce the bug and rerun the failing check. | Hand off the goal, verified decisions, and file paths. |
-| [English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md) · [Karpathy 中文原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md) | [English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md) · [Schmid 中文原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md) |
-
-Preview on GitHub · [Karpathy](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md) · [Schmid](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md)
-
-## Project setup
-
-- **Codex** reads `AGENTS.md` by default. A nonempty `AGENTS.override.md` in the same directory takes precedence. Start a fresh session and ask which files it loaded. [Codex guide](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
-- **Gemini CLI** reads `GEMINI.md` by default. Use the project’s configured filename if it differs. Run `/memory reload`, then `/memory show`. [Gemini CLI guide](https://geminicli.com/docs/cli/gemini-md/)
-
-For a manual install, save the selected Markdown at the project root. If the file exists, review the diff and merge only the rules you need. For offline use, attach the downloaded file with the prompt.
-
-## Sources
-
-**Karpathy.** Multica organized Karpathy’s observations into four principles. This edition preserves the earlier bilingual text and its applicable MIT notice.
-
-[Karpathy on X](https://x.com/karpathy/status/2015883857489522876) · [Multica guidelines](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#license) · [Earlier bilingual edition](https://github.com/liuzhihang/karpathy-agents-md/tree/396921a95c48ef0071f09e22482fe1414030d552)
-
-**Schmid.** This independent adaptation draws on Schmid’s article. He describes keeping personal habits in user instructions, test commands in the project, and tool arguments in the interface. Codila’s graphic is a separate compilation. The template is distinct from Schmid’s own `GEMINI.md` and carries no Google endorsement.
-
-[Schmid’s article](https://www.philschmid.de/gemini-4-neon-context-engineering) · [Codila’s X post](https://x.com/0xCodila/status/2126739772580208948) · [Full-size original](https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig)
-
 <details>
-<summary>Preview Codila’s reference graphic</summary>
+<summary>Manual setup for Codex and Gemini CLI</summary>
 
-<a href="https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=small" width="280" alt="Codila’s compilation of Schmid’s context advice, model notes and Skills"></a>
+Download one Markdown file from the directory. If the project already has instructions, review the diff and merge the rules you need. Keep existing commands and constraints.
+
+- **Codex** reads `AGENTS.md` at the project root. A nonempty `AGENTS.override.md` in the same directory takes precedence. Start a new session after editing. [Codex guide](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- **Gemini CLI** reads `GEMINI.md` by default. Use the project's configured filename if it differs. Run `/memory reload`, then `/memory show` to inspect the loaded instructions. [Gemini CLI guide](https://geminicli.com/docs/cli/gemini-md/)
 
 </details>
 
-## Verification
+## Sources
 
-Codex CLI 0.172.0 loaded all four files in fresh sessions. The Chinese prompts also passed fresh-install and merge checks in Codex. Gemini CLI setup follows its documentation and has not been tested here. For the task comparison and its limits, see the [original trial results](https://github.com/liuzhihang/open-agents-md/blob/d1700e2e097018d5abea049ec7b197b574f2312c/README.md#verification).
+- **Karpathy.** Multica distilled Karpathy's observations on AI coding into four principles. Both language editions retain the applicable MIT notice. [Karpathy on X](https://x.com/karpathy/status/2015883857489522876) · [Multica guidelines](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#license)
+- **Schmid.** An independent adaptation of Schmid's personal article. His examples put personal habits in user settings, project commands in the repository, and argument constraints in tool interfaces. His own `GEMINI.md` excerpt is in the article. This profile has no Google endorsement. [Schmid’s article](https://www.philschmid.de/gemini-4-neon-context-engineering)
 
-Licensing for this repository’s own material is still pending.
+<details>
+<summary>Codila’s reference graphic · original post and image</summary>
+
+Codila compiled several sources into this graphic. [Post on X](https://x.com/0xCodila/status/2126739772580208948) · [Full-size image](https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig)
+
+<a href="https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig"><img src="https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=small" width="280" alt="Codila’s graphic covering context rules, model notes and Skills"></a>
+
+</details>
+
+Original material in this repository is available under the [MIT License](LICENSE). Linked articles and images retain their original terms.
+
+[k-en]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md
+[k-zh]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md
+[s-en]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md
+[s-zh]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md
