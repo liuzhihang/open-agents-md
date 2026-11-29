@@ -1,22 +1,18 @@
-# open-agents-md
+<h1 align="center"><img src="assets/readme/mark.png" alt="" width="52" height="52" align="middle">&nbsp; open-agents-md</h1>
 
-[简体中文使用说明](https://github.com/liuzhihang/open-agents-md/blob/main/README.zh-CN.md)
+<p align="center">
+  <a href="README.md"><img src="assets/readme/english.png" alt="English README" width="97" height="28"></a>
+  <a href="README.zh-CN.md"><img src="assets/readme/zh-cn.png" alt="简体中文 README" width="109" height="28"></a>
+</p>
 
-Choose **Karpathy** to keep code changes focused, or **Schmid** to decide what context to load and pass on. Open your target project in Codex or Gemini CLI and paste the prompt under your choice.
+<p align="center"><strong>Project instructions for Codex and Gemini CLI, ready to copy.</strong></p>
 
-| Client | Project file | Check after installing |
-| --- | --- | --- |
-| [Codex](https://learn.chatgpt.com/docs/agent-configuration/agents-md) | `AGENTS.md` by default. A nonempty `AGENTS.override.md` in the same directory takes precedence. | Start a fresh session in the project and ask which instructions it loaded. |
-| [Gemini CLI](https://geminicli.com/docs/cli/gemini-md/) | `GEMINI.md` by default. Follow the project’s configured filename if it differs. | Run `/memory reload`, then `/memory show`. |
+## Quick start
 
-## Karpathy · Make a focused code change
+Open your project in Codex or Gemini CLI. Expand one profile below and paste its prompt into the session.
 
-- State assumptions that could change the solution.
-- Use the simplest implementation that meets the request.
-- Keep the diff focused and preserve existing edits.
-- Reproduce the failure, then rerun the same check after the fix.
-
-[Karpathy English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md) · [GitHub preview](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md) · [Karpathy 中文配置原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md)
+<details>
+<summary><strong>Karpathy · Install coding guidelines</strong></summary>
 
 ```text
 Install the English Karpathy profile in this project from the attached file or this URL:
@@ -26,14 +22,10 @@ If absent, copy the full file. If present, compare first and merge only missing,
 Keep project commands, constraints, and source notices. Report the changed path and any conflicts.
 ```
 
-## Schmid · Keep the right context
+</details>
 
-- Open the references the current task calls for.
-- Keep each rule in one place. Personal preferences go in user settings, test commands in the project, and tool arguments in the tool schema.
-- For visual work, render the result and inspect it before handing it over.
-- When work changes phase, pass on the goal, verified decisions, and exact file paths.
-
-[Schmid English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md) · [GitHub preview](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md) · [Schmid 中文配置原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md)
+<details>
+<summary><strong>Schmid · Install context guidelines</strong></summary>
 
 ```text
 Install the English Schmid profile in this project from the attached file or this URL:
@@ -43,12 +35,36 @@ If absent, copy the full file. If present, compare first and merge only missing,
 Keep project commands, constraints, and source notices. Report the changed path and any conflicts.
 ```
 
-For manual setup, save the linked Markdown under the project filename above. If that file exists, review the diff and merge only the rules you need. If your client is offline, attach the downloaded file with the prompt.
+</details>
+
+## Which profile fits?
+
+| Andrej Karpathy · Code changes | Philipp Schmid · Context |
+| --- | --- |
+| State assumptions before editing. | Read references when the task needs them. |
+| Use the simplest solution that works. | Maintain each rule in one place. |
+| Limit the diff and preserve existing edits. | Open the render and inspect the layout or motion. |
+| Reproduce the bug and rerun the failing check. | Hand off the goal, verified decisions, and file paths. |
+| [English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md) · [Karpathy 中文原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md) | [English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md) · [Schmid 中文原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md) |
+
+Preview on GitHub · [Karpathy](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md) · [Schmid](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md)
+
+## Project setup
+
+- **Codex** reads `AGENTS.md` by default. A nonempty `AGENTS.override.md` in the same directory takes precedence. Start a fresh session and ask which files it loaded. [Codex guide](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- **Gemini CLI** reads `GEMINI.md` by default. Use the project’s configured filename if it differs. Run `/memory reload`, then `/memory show`. [Gemini CLI guide](https://geminicli.com/docs/cli/gemini-md/)
+
+For a manual install, save the selected Markdown at the project root. If the file exists, review the diff and merge only the rules you need. For offline use, attach the downloaded file with the prompt.
 
 ## Sources
 
-- **Karpathy.** The four principles come from Multica’s reading of Karpathy’s observations. The files preserve the earlier project’s wording and the applicable MIT notice. [Karpathy on X](https://x.com/karpathy/status/2015883857489522876) · [Multica guidelines](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#license) · [Earlier bilingual edition](https://github.com/liuzhihang/karpathy-agents-md/tree/396921a95c48ef0071f09e22482fe1414030d552)
-- **Schmid.** This profile independently adapts his article. Codila’s graphic is a separate compilation. The profile is neither Schmid’s original `GEMINI.md` nor an official Google configuration. [Schmid’s article](https://www.philschmid.de/gemini-4-neon-context-engineering) · [Codila’s X post](https://x.com/0xCodila/status/2126739772580208948) · [Full-size original](https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig)
+**Karpathy.** Multica organized Karpathy’s observations into four principles. This edition preserves the earlier bilingual text and its applicable MIT notice.
+
+[Karpathy on X](https://x.com/karpathy/status/2015883857489522876) · [Multica guidelines](https://github.com/multica-ai/andrej-karpathy-skills/blob/2c606141936f1eeef17fa3043a72095b4765b9c2/README.md#license) · [Earlier bilingual edition](https://github.com/liuzhihang/karpathy-agents-md/tree/396921a95c48ef0071f09e22482fe1414030d552)
+
+**Schmid.** This independent adaptation draws on Schmid’s article. He describes keeping personal habits in user instructions, test commands in the project, and tool arguments in the interface. Codila’s graphic is a separate compilation. The template is distinct from Schmid’s own `GEMINI.md` and carries no Google endorsement.
+
+[Schmid’s article](https://www.philschmid.de/gemini-4-neon-context-engineering) · [Codila’s X post](https://x.com/0xCodila/status/2126739772580208948) · [Full-size original](https://pbs.twimg.com/media/HYOFGmvWoAAQnIA.jpg?name=orig)
 
 <details>
 <summary>Preview Codila’s reference graphic</summary>
