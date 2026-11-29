@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/readme/mark.png" alt="" width="52" height="52" align="middle">&nbsp; open-agents-md</h1>
+<h1 align="center"><img src="assets/readme/mark.png" alt="" width="52" height="52" align="absmiddle">&nbsp; open-agents-md</h1>
 
 <p align="center">
   <a href="README.md"><img src="assets/readme/english.png" alt="English README" width="97" height="28"></a>
