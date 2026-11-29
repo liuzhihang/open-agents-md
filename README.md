@@ -43,8 +43,8 @@ Select a name to read the English profile. Expand a prompt in the Install column
 [Preview the English profile](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md)
 
 ```text
-Install this profile in the current project’s instruction file
-(Codex defaults to AGENTS.md, Gemini CLI to GEMINI.md).
+Install this profile in exactly one project file for the client running this prompt
+(AGENTS.md by default in Codex, GEMINI.md in Gemini CLI).
 https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md
 Copy it in full for a new file, or review the diff before merging
 only missing, compatible rules into an existing file, preserving
@@ -72,8 +72,8 @@ project commands, constraints and source notices.
 [Preview the English profile](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md)
 
 ```text
-Install this profile in the current project’s instruction file
-(Codex defaults to AGENTS.md, Gemini CLI to GEMINI.md).
+Install this profile in exactly one project file for the client running this prompt
+(AGENTS.md by default in Codex, GEMINI.md in Gemini CLI).
 https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md
 Copy it in full for a new file, or review the diff before merging
 only missing, compatible rules into an existing file, preserving

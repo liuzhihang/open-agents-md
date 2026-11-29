@@ -43,7 +43,7 @@
 [预览中文配置](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/zh-CN/AGENTS.md)
 
 ```text
-请将这份配置安装到当前项目的指令文件（Codex 默认 AGENTS.md，Gemini CLI 默认 GEMINI.md）。
+请把这份配置装到当前项目，只写当前客户端使用的那一个指令文件（Codex 默认 AGENTS.md，Gemini CLI 默认 GEMINI.md）。
 https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/zh-CN/AGENTS.md
 新建文件时完整复制，已有配置先看 diff，再合并缺少且不冲突的规则，保留项目命令、约束和来源声明。
 ```
@@ -69,7 +69,7 @@ https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/
 [预览中文配置](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/zh-CN/AGENTS.md)
 
 ```text
-请将这份配置安装到当前项目的指令文件（Codex 默认 AGENTS.md，Gemini CLI 默认 GEMINI.md）。
+请把这份配置装到当前项目，只写当前客户端使用的那一个指令文件（Codex 默认 AGENTS.md，Gemini CLI 默认 GEMINI.md）。
 https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/zh-CN/AGENTS.md
 新建文件时完整复制，已有配置先看 diff，再合并缺少且不冲突的规则，保留项目命令、约束和来源声明。
 ```
