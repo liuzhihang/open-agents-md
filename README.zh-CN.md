@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://github.com/liuzhihang/open-agents-md/tree/main"><img src="assets/readme/robot.png" width="64" height="64" align="absmiddle" alt=""> open-agents-md</a>
+  <a href="https://github.com/liuzhihang/open-agents-md/tree/main"><img src="assets/readme/clipboard-robot.png" width="64" height="64" align="absmiddle" alt=""> open-agents-md</a>
 </h1>
 
 <p align="center">适用于 Codex 和 Gemini CLI 的项目指令，选一份即可使用。</p>
@@ -43,11 +43,17 @@
 [中文配置原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md)
 
 ```text
-请把附件或以下链接中的 Karpathy 中文配置安装到当前项目：
-https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md
-使用当前客户端在项目根目录读取的指令文件（Codex 默认 AGENTS.md，Gemini CLI 默认 GEMINI.md）。
-文件不存在就完整复制；已有则先看差异，只合并缺少且不冲突的规则。
-保留项目命令、约束和来源声明，最后告诉我修改的路径和遇到的冲突。
+把下面仓库 main 分支里的文件装到当前项目。
+https://github.com/liuzhihang/open-agents-md
+profiles/andrej-karpathy/zh-CN/AGENTS.md
+
+使用当前客户端的项目指令文件。
+Codex 默认使用 AGENTS.md。
+Gemini CLI 默认使用 GEMINI.md。
+文件不存在就完整复制。已有文件先看差异，
+只合并缺少且不冲突的规则。保留项目命令、
+约束和来源声明。告诉我改了哪个文件，
+以及遇到的冲突。
 ```
 
 </details>
@@ -71,11 +77,17 @@ https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej
 [中文配置原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md)
 
 ```text
-请把附件或以下链接中的 Schmid 中文配置安装到当前项目：
-https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md
-使用当前客户端在项目根目录读取的指令文件（Codex 默认 AGENTS.md，Gemini CLI 默认 GEMINI.md）。
-文件不存在就完整复制；已有则先看差异，只合并缺少且不冲突的规则。
-保留项目命令、约束和来源声明，最后告诉我修改的路径和遇到的冲突。
+把下面仓库 main 分支里的文件装到当前项目。
+https://github.com/liuzhihang/open-agents-md
+profiles/philipp-schmid/zh-CN/AGENTS.md
+
+使用当前客户端的项目指令文件。
+Codex 默认使用 AGENTS.md。
+Gemini CLI 默认使用 GEMINI.md。
+文件不存在就完整复制。已有文件先看差异，
+只合并缺少且不冲突的规则。保留项目命令、
+约束和来源声明。告诉我改了哪个文件，
+以及遇到的冲突。
 ```
 
 </details>

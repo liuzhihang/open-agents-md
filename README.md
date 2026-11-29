@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://github.com/liuzhihang/open-agents-md/tree/main"><img src="assets/readme/robot.png" width="64" height="64" align="absmiddle" alt=""> open-agents-md</a>
+  <a href="https://github.com/liuzhihang/open-agents-md/tree/main"><img src="assets/readme/clipboard-robot.png" width="64" height="64" align="absmiddle" alt=""> open-agents-md</a>
 </h1>
 
 <p align="center">Ready-to-use project instructions for Codex and Gemini CLI.</p>
@@ -43,11 +43,19 @@ Select a name to read the English profile. Expand a prompt in the Install column
 [English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md)
 
 ```text
-Install the English Karpathy profile in this project from the attached file or this URL:
-https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md
-Use the active project-root instruction file for this client (Codex defaults to AGENTS.md, Gemini CLI to GEMINI.md).
-If absent, copy the full file. If present, compare first and merge only missing, compatible rules.
-Keep project commands, constraints, and source notices. Report the changed path and any conflicts.
+Install this profile in my current project.
+Use the repository and file below on main.
+https://github.com/liuzhihang/open-agents-md
+profiles/andrej-karpathy/en/AGENTS.md
+
+Use the active project instruction file.
+Codex defaults to AGENTS.md.
+Gemini CLI defaults to GEMINI.md.
+If missing, copy the whole file.
+If present, review the diff and add only
+missing rules that fit. Keep commands,
+constraints and source notices. Report
+the edited path and any conflicts.
 ```
 
 </details>
@@ -71,11 +79,19 @@ Keep project commands, constraints, and source notices. Report the changed path 
 [English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md)
 
 ```text
-Install the English Schmid profile in this project from the attached file or this URL:
-https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md
-Use the active project-root instruction file for this client (Codex defaults to AGENTS.md, Gemini CLI to GEMINI.md).
-If absent, copy the full file. If present, compare first and merge only missing, compatible rules.
-Keep project commands, constraints, and source notices. Report the changed path and any conflicts.
+Install this profile in my current project.
+Use the repository and file below on main.
+https://github.com/liuzhihang/open-agents-md
+profiles/philipp-schmid/en/AGENTS.md
+
+Use the active project instruction file.
+Codex defaults to AGENTS.md.
+Gemini CLI defaults to GEMINI.md.
+If missing, copy the whole file.
+If present, review the diff and add only
+missing rules that fit. Keep commands,
+constraints and source notices. Report
+the edited path and any conflicts.
 ```
 
 </details>
