@@ -16,10 +16,35 @@
 
 ## Profile directory
 
-| Profile & use case | Markdown | Core rules | Agents | Install |
-| --- | --- | --- | --- | --- |
-| **Andrej Karpathy**<br>Bug fixes and small features | [EN][k-en] · [中文][k-zh] | State assumptions, choose the simplest fix, limit the diff, and verify the result. | Codex<br>Gemini CLI | [Guide](#install-karpathy) |
-| **Philipp Schmid**<br>Multi-stage work and UI reviews | [EN][s-en] · [中文][s-zh] | Read on demand, keep one copy of each rule, inspect the render, and hand off verified decisions and file paths. | Codex<br>Gemini CLI | [Guide](#install-schmid) |
+Open a language link to read the file, or [install with a prompt](#install-a-profile). On narrow screens, scroll the table sideways.
+
+<table>
+  <thead>
+    <tr>
+      <th nowrap>Profile & use case</th>
+      <th nowrap>Core rules</th>
+      <th nowrap>Markdown</th>
+      <th nowrap>Agents</th>
+      <th nowrap>Install</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Andrej Karpathy</strong><br>Bug fixes and small features</td>
+      <td nowrap>State assumptions.<br>Choose the simplest fix.<br>Keep the diff focused.<br>Verify the result.</td>
+      <td nowrap><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md">EN</a> · <a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md">中文</a></td>
+      <td nowrap>Codex<br>Gemini CLI</td>
+      <td><a href="#install-karpathy">Guide</a></td>
+    </tr>
+    <tr>
+      <td><strong>Philipp Schmid</strong><br>Multi-stage work and UI reviews</td>
+      <td nowrap>Read on demand.<br>Keep each rule in one place.<br>Inspect the rendered UI.<br>Hand off verified decisions and paths.</td>
+      <td nowrap><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md">EN</a> · <a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md">中文</a></td>
+      <td nowrap>Codex<br>Gemini CLI</td>
+      <td><a href="#install-schmid">Guide</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Install a profile
 
@@ -76,8 +101,3 @@ Codila compiled several sources into this graphic. [Post on X](https://x.com/0xC
 </details>
 
 Original material in this repository is available under the [MIT License](LICENSE). Linked articles and images retain their original terms.
-
-[k-en]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md
-[k-zh]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md
-[s-en]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md
-[s-zh]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md

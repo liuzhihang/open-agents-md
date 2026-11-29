@@ -16,10 +16,35 @@
 
 ## 配置目录
 
-| 配置与适用场景 | 配置地址 | 核心内容 | 适用 Agent | 安装指南 |
-| --- | --- | --- | --- | --- |
-| **Andrej Karpathy**<br>修 Bug、加小功能 | [中文][k-zh] · [EN][k-en] | 说清假设，选简单实现，只改相关代码，按验收条件验证结果。 | Codex<br>Gemini CLI | [查看](#install-karpathy) |
-| **Philipp Schmid**<br>多阶段任务、界面验收 | [中文][s-zh] · [EN][s-en] | 按需读资料，每条规则只写一次，检查实际渲染，交接已核实的决定和文件路径。 | Codex<br>Gemini CLI | [查看](#install-schmid) |
+点语言查看配置，或直接[用提示词安装](#安装到项目)。小屏可左右滑动表格。
+
+<table>
+  <thead>
+    <tr>
+      <th nowrap>配置与场景</th>
+      <th nowrap>核心内容</th>
+      <th nowrap>配置地址</th>
+      <th nowrap>适用 Agent</th>
+      <th nowrap>安装指南</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Andrej Karpathy</strong><br>修 Bug、加小功能</td>
+      <td nowrap>动手前说清假设<br>优先选简单实现<br>只改与任务相关的代码<br>按验收条件验证结果</td>
+      <td nowrap><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md">中文</a> · <a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md">EN</a></td>
+      <td nowrap>Codex<br>Gemini CLI</td>
+      <td><a href="#install-karpathy">查看</a></td>
+    </tr>
+    <tr>
+      <td><strong>Philipp Schmid</strong><br>多阶段任务、界面验收</td>
+      <td nowrap>需要时再查资料<br>每条规则只写一次<br>检查实际渲染结果<br>交接已核实的决定和文件路径</td>
+      <td nowrap><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md">中文</a> · <a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md">EN</a></td>
+      <td nowrap>Codex<br>Gemini CLI</td>
+      <td><a href="#install-schmid">查看</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 安装到项目
 
@@ -76,8 +101,3 @@ Codila 将多份资料汇编成了这张图。[X 原帖](https://x.com/0xCodila/
 </details>
 
 本仓库的原创内容采用 [MIT 许可证](LICENSE)。所引用的文章与图片各自沿用原许可条件。
-
-[k-en]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md
-[k-zh]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md
-[s-en]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md
-[s-zh]: https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md
