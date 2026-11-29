@@ -26,7 +26,7 @@ Select a name to read the English profile. Expand a prompt in the Install column
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md">Andrej Karpathy</a></td>
+      <td><a href="https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md">Andrej Karpathy</a></td>
       <td nowrap>
         <ul>
           <li>State assumptions.</li>
@@ -40,7 +40,7 @@ Select a name to read the English profile. Expand a prompt in the Install column
         <details>
           <summary>Prompt</summary>
 
-[English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md)
+[Preview the English profile](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md)
 
 ```text
 Install this profile in my current project.
@@ -62,7 +62,7 @@ the edited path and any conflicts.
       </td>
     </tr>
     <tr>
-      <td><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md">Philipp Schmid</a></td>
+      <td><a href="https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md">Philipp Schmid</a></td>
       <td nowrap>
         <ul>
           <li>Read on demand.</li>
@@ -76,7 +76,7 @@ the edited path and any conflicts.
         <details>
           <summary>Prompt</summary>
 
-[English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md)
+[Preview the English profile](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md)
 
 ```text
 Install this profile in my current project.

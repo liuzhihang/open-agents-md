@@ -26,7 +26,7 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md">Andrej Karpathy</a></td>
+      <td><a href="https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md">Andrej Karpathy</a></td>
       <td nowrap>
         <ul>
           <li>动手前说清假设</li>
@@ -40,7 +40,7 @@
         <details>
           <summary>提示词</summary>
 
-[中文配置原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md)
+[预览中文配置](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/zh-CN/AGENTS.md)
 
 ```text
 把下面仓库 main 分支里的文件装到当前项目。
@@ -60,7 +60,7 @@ Gemini CLI 默认使用 GEMINI.md。
       </td>
     </tr>
     <tr>
-      <td><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md">Philipp Schmid</a></td>
+      <td><a href="https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/en/AGENTS.md">Philipp Schmid</a></td>
       <td nowrap>
         <ul>
           <li>需要时再查资料</li>
@@ -74,7 +74,7 @@ Gemini CLI 默认使用 GEMINI.md。
         <details>
           <summary>提示词</summary>
 
-[中文配置原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md)
+[预览中文配置](https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/zh-CN/AGENTS.md)
 
 ```text
 把下面仓库 main 分支里的文件装到当前项目。
