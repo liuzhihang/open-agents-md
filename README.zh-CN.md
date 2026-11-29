@@ -13,42 +13,34 @@
 
 ## 配置目录
 
-点语言查看配置，或直接[用提示词安装](#安装到项目)。小屏可左右滑动表格。
+点人名查看英文配置。在「安装」列展开中文提示词，复制到目标项目的 Agent 会话。
 
 <table>
   <thead>
     <tr>
-      <th nowrap>配置与场景</th>
+      <th nowrap>来源</th>
       <th nowrap>核心内容</th>
-      <th nowrap>配置地址</th>
       <th nowrap>适用 Agent</th>
       <th nowrap>安装</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Andrej Karpathy</strong><br>修 Bug、加小功能</td>
-      <td nowrap>动手前说清假设<br>优先选简单实现<br>只改与任务相关的代码<br>按验收条件验证结果</td>
-      <td nowrap><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md">中文</a> · <a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md">EN</a></td>
+      <td><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md">Andrej Karpathy</a></td>
+      <td nowrap>
+        <ul>
+          <li>动手前说清假设</li>
+          <li>优先选简单实现</li>
+          <li>只改与任务相关的代码</li>
+          <li>按验收条件验证结果</li>
+        </ul>
+      </td>
       <td nowrap>Codex<br>Gemini CLI</td>
-      <td><a href="#install-karpathy">指南</a></td>
-    </tr>
-    <tr>
-      <td><strong>Philipp Schmid</strong><br>多阶段任务、界面验收</td>
-      <td nowrap>需要时再查资料<br>每条规则只写一次<br>检查实际渲染结果<br>交接已核实的决定和路径</td>
-      <td nowrap><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md">中文</a> · <a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md">EN</a></td>
-      <td nowrap>Codex<br>Gemini CLI</td>
-      <td><a href="#install-schmid">指南</a></td>
-    </tr>
-  </tbody>
-</table>
+      <td>
+        <details>
+          <summary>提示词</summary>
 
-## 安装到项目
-
-在目标项目里打开 Agent，展开所选配置，把提示词复制到会话里。
-
-<details>
-<summary><a name="install-karpathy"></a><strong>Karpathy · 编码行为准则</strong></summary>
+[中文配置原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md)
 
 ```text
 请把附件或以下链接中的 Karpathy 中文配置安装到当前项目：
@@ -59,9 +51,24 @@ https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej
 ```
 
 </details>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md">Philipp Schmid</a></td>
+      <td nowrap>
+        <ul>
+          <li>需要时再查资料</li>
+          <li>每条规则只写一次</li>
+          <li>检查实际渲染结果</li>
+          <li>交接已核实的决定和路径</li>
+        </ul>
+      </td>
+      <td nowrap>Codex<br>Gemini CLI</td>
+      <td>
+        <details>
+          <summary>提示词</summary>
 
-<details>
-<summary><a name="install-schmid"></a><strong>Schmid · 上下文管理准则</strong></summary>
+[中文配置原文](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md)
 
 ```text
 请把附件或以下链接中的 Schmid 中文配置安装到当前项目：
@@ -72,6 +79,10 @@ https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philip
 ```
 
 </details>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
 <summary>手动配置 Codex 或 Gemini CLI</summary>

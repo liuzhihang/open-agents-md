@@ -13,42 +13,34 @@
 
 ## Profile directory
 
-Open a language link to read the file, or [install with a prompt](#install-a-profile). On narrow screens, scroll the table sideways.
+Select a name to read the English profile. Expand a prompt in the Install column and paste it into your project’s agent session.
 
 <table>
   <thead>
     <tr>
-      <th>Profile &amp; use case</th>
+      <th nowrap>Source</th>
       <th nowrap>Core rules</th>
-      <th nowrap>Markdown</th>
       <th nowrap>Agents</th>
       <th nowrap>Install</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Andrej Karpathy</strong><br>Bug fixes and small features</td>
-      <td nowrap>State assumptions.<br>Choose the simplest fix.<br>Keep the diff focused.<br>Verify the result.</td>
-      <td nowrap><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md">EN</a> · <a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/zh-CN/AGENTS.md">中文</a></td>
+      <td><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md">Andrej Karpathy</a></td>
+      <td nowrap>
+        <ul>
+          <li>State assumptions.</li>
+          <li>Choose the simplest fix.</li>
+          <li>Keep the diff focused.</li>
+          <li>Verify the result.</li>
+        </ul>
+      </td>
       <td nowrap>Codex<br>Gemini CLI</td>
-      <td><a href="#install-karpathy">Guide</a></td>
-    </tr>
-    <tr>
-      <td><strong>Philipp Schmid</strong><br>Multi-stage work and UI reviews</td>
-      <td nowrap>Read on demand.<br>Keep each rule in one place.<br>Inspect the rendered UI.<br>Share verified decisions and paths.</td>
-      <td nowrap><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md">EN</a> · <a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md">中文</a></td>
-      <td nowrap>Codex<br>Gemini CLI</td>
-      <td><a href="#install-schmid">Guide</a></td>
-    </tr>
-  </tbody>
-</table>
+      <td>
+        <details>
+          <summary>Prompt</summary>
 
-## Install a profile
-
-Open the target project in your agent. Expand one guide and paste the prompt into your session.
-
-<details>
-<summary><a name="install-karpathy"></a><strong>Karpathy · Coding guidelines</strong></summary>
+[English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/andrej-karpathy/en/AGENTS.md)
 
 ```text
 Install the English Karpathy profile in this project from the attached file or this URL:
@@ -59,9 +51,24 @@ Keep project commands, constraints, and source notices. Report the changed path 
 ```
 
 </details>
+      </td>
+    </tr>
+    <tr>
+      <td><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md">Philipp Schmid</a></td>
+      <td nowrap>
+        <ul>
+          <li>Read on demand.</li>
+          <li>Keep each rule in one place.</li>
+          <li>Inspect the rendered UI.</li>
+          <li>Share verified decisions and paths.</li>
+        </ul>
+      </td>
+      <td nowrap>Codex<br>Gemini CLI</td>
+      <td>
+        <details>
+          <summary>Prompt</summary>
 
-<details>
-<summary><a name="install-schmid"></a><strong>Schmid · Context management</strong></summary>
+[English Markdown](https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md)
 
 ```text
 Install the English Schmid profile in this project from the attached file or this URL:
@@ -72,6 +79,10 @@ Keep project commands, constraints, and source notices. Report the changed path 
 ```
 
 </details>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
 <summary>Manual setup for Codex and Gemini CLI</summary>
