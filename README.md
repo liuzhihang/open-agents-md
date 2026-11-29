@@ -21,7 +21,7 @@ Open a language link to read the file, or [install with a prompt](#install-a-pro
 <table>
   <thead>
     <tr>
-      <th nowrap>Profile & use case</th>
+      <th>Profile &amp; use case</th>
       <th nowrap>Core rules</th>
       <th nowrap>Markdown</th>
       <th nowrap>Agents</th>
@@ -38,7 +38,7 @@ Open a language link to read the file, or [install with a prompt](#install-a-pro
     </tr>
     <tr>
       <td><strong>Philipp Schmid</strong><br>Multi-stage work and UI reviews</td>
-      <td nowrap>Read on demand.<br>Keep each rule in one place.<br>Inspect the rendered UI.<br>Hand off verified decisions and paths.</td>
+      <td nowrap>Read on demand.<br>Keep each rule in one place.<br>Inspect the rendered UI.<br>Share verified decisions and paths.</td>
       <td nowrap><a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/en/AGENTS.md">EN</a> · <a href="https://raw.githubusercontent.com/liuzhihang/open-agents-md/main/profiles/philipp-schmid/zh-CN/AGENTS.md">中文</a></td>
       <td nowrap>Codex<br>Gemini CLI</td>
       <td><a href="#install-schmid">Guide</a></td>
