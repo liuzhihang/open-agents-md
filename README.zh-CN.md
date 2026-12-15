@@ -2,7 +2,7 @@
   <a href="https://github.com/liuzhihang/open-agents-md/tree/main"><img src="assets/readme/clipboard-robot.png" width="64" height="64" align="absmiddle" alt=""> open-agents-md</a>
 </h1>
 
-<p align="center">适用于 Codex 和 Gemini CLI 的项目指令，选一份即可使用。</p>
+<p align="center">我的 Codex 全局配置，以及给 Codex 和 Gemini CLI 用的项目模板。</p>
 
 <p align="center">
   <a href="README.md"><img alt="English README" src="https://img.shields.io/badge/English-455468?style=flat-square"></a>
@@ -11,13 +11,15 @@
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-755338?style=flat-square"></a>
 </p>
 
-## 我的 Codex 自用配置
+## 我的 Codex 全局配置
 
-[我的全局 AGENTS.md](profiles/liuzhihang/zh-CN/AGENTS.md) 是我日常用的版本，以 Karpathy 的四条原则为基础。我会继续在实际使用中迭代这份配置。它是个人全局配置，不是项目模板。
+[我的 AGENTS.md](profiles/liuzhihang/zh-CN/AGENTS.md) 是我在不同项目里日常用的版本。它以 Karpathy 的四条原则为基础，补上了规格驱动开发（SDD）、结果验证，以及什么时候用、怎么用子 Agent。我会继续在实际使用中迭代它。
 
-## 配置目录
+想试用，可以先看差异，把需要的规则合入 `~/.codex/AGENTS.md`。如果设置了 `CODEX_HOME`，就用那个目录下的文件；同目录已有生效的 `AGENTS.override.md`，就改那份。然后新开 Codex 会话。项目专用命令和约束仍留在各自仓库。[Codex 官方文档](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 
-点人名查看英文配置。在「安装」列展开中文提示词，复制到目标项目的 Agent 会话。
+## 项目配置模板
+
+只想给某个仓库加规则，就从下表选一份。点人名可查看英文版，也可以展开中文安装提示词，发给目标项目里正在使用的 Agent。
 
 <table>
   <thead>
@@ -85,7 +87,7 @@ https://github.com/liuzhihang/open-agents-md/blob/main/profiles/philipp-schmid/z
 </table>
 
 <details>
-<summary>手动配置 Codex 或 Gemini CLI</summary>
+<summary>手动配置单个项目</summary>
 
 从表中下载一份 Markdown 文件。项目已有指令时，先看 diff，只合并需要的规则，保留原有命令和约束。
 

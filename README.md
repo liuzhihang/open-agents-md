@@ -2,7 +2,7 @@
   <a href="https://github.com/liuzhihang/open-agents-md/tree/main"><img src="assets/readme/clipboard-robot.png" width="64" height="64" align="absmiddle" alt=""> open-agents-md</a>
 </h1>
 
-<p align="center">Ready-to-use project instructions for Codex and Gemini CLI.</p>
+<p align="center">My global Codex instructions, plus project profiles for Codex and Gemini CLI.</p>
 
 <p align="center">
   <a href="README.md"><img alt="English README" src="https://img.shields.io/badge/English-455468?style=flat-square"></a>
@@ -11,13 +11,15 @@
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-755338?style=flat-square"></a>
 </p>
 
-## My personal Codex setup
+## My global Codex instructions
 
-[My global AGENTS.md (Simplified Chinese)](profiles/liuzhihang/zh-CN/AGENTS.md) is the configuration I use day to day. It builds on Karpathy’s four principles, and I’ll keep refining it as I use it. It’s a personal setup, not a project template.
+[My AGENTS.md (Simplified Chinese)](profiles/liuzhihang/zh-CN/AGENTS.md) is what I use across projects. It builds on Karpathy’s four principles and adds spec-driven development, verification, and when and how I delegate to subagents. I’ll keep refining it as I use it.
 
-## Profile directory
+To try it, review and merge the rules you want into `~/.codex/AGENTS.md` (or `$CODEX_HOME/AGENTS.md` if you use a custom Codex home). If a non-empty `AGENTS.override.md` is already active there, update that file instead. Start a new Codex session. Keep project-specific commands and constraints in the repository. [Codex guide](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 
-Select a name to read the English profile. Expand a prompt in the Install column and paste it into your project’s agent session.
+## Project profiles
+
+Use the profiles below when you want instructions for one repository. Select a name to preview a profile, or expand the install prompt for the agent already running in that project.
 
 <table>
   <thead>
@@ -91,7 +93,7 @@ project commands, constraints and source notices.
 </table>
 
 <details>
-<summary>Manual setup for Codex and Gemini CLI</summary>
+<summary>Manual project setup for Codex and Gemini CLI</summary>
 
 Download one Markdown file from the directory. If the project already has instructions, review the diff and merge the rules you need. Keep existing commands and constraints.
 
