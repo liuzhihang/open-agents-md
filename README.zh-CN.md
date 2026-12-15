@@ -11,15 +11,9 @@
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-755338?style=flat-square"></a>
 </p>
 
-## 我的 Codex 全局配置
+## 配置目录
 
-[我的 AGENTS.md](profiles/liuzhihang/zh-CN/AGENTS.md) 是我在不同项目里日常用的版本。它以 Karpathy 的四条原则为基础，补上了规格驱动开发（SDD）、结果验证，以及什么时候用、怎么用子 Agent。我会继续在实际使用中迭代它。
-
-想试用，可以先看差异，把需要的规则合入 `~/.codex/AGENTS.md`。如果设置了 `CODEX_HOME`，就用那个目录下的文件；同目录已有生效的 `AGENTS.override.md`，就改那份。然后新开 Codex 会话。项目专用命令和约束仍留在各自仓库。[Codex 官方文档](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
-
-## 项目配置模板
-
-只想给某个仓库加规则，就从下表选一份。点人名可查看英文版，也可以展开中文安装提示词，发给目标项目里正在使用的 Agent。
+第一项是我的 Codex 全局配置，后两项是单个项目用的模板。
 
 <table>
   <thead>
@@ -31,6 +25,19 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="profiles/liuzhihang/zh-CN/AGENTS.md">我的自用配置</a></td>
+      <td>基于 Karpathy 的四条原则，补上 SDD、结果验证和多 Agent 协作。我会边用边改。</td>
+      <td nowrap>Codex（全局）</td>
+      <td>
+        <details>
+          <summary>全局配置方法</summary>
+
+先看差异，再把需要的规则合入 Codex 的全局 `AGENTS.md`（默认 `~/.codex/AGENTS.md`）。如果设置了 `CODEX_HOME`，就用该目录；如已有非空的 `AGENTS.override.md`，它优先。修改后新开会话。[Codex 官方文档](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+
+</details>
+      </td>
+    </tr>
     <tr>
       <td><a href="https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md">Andrej Karpathy</a></td>
       <td nowrap>
