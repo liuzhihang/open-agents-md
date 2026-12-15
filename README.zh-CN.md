@@ -11,6 +11,10 @@
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-755338?style=flat-square"></a>
 </p>
 
+## 我的 Codex 自用配置
+
+[我的全局 AGENTS.md](profiles/liuzhihang/zh-CN/AGENTS.md) 是我日常用的版本，以 Karpathy 的四条原则为基础。我会继续在实际使用中迭代这份配置。它是个人全局配置，不是项目模板。
+
 ## 配置目录
 
 点人名查看英文配置。在「安装」列展开中文提示词，复制到目标项目的 Agent 会话。
