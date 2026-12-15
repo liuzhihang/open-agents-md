@@ -11,6 +11,10 @@
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-755338?style=flat-square"></a>
 </p>
 
+## My personal Codex setup
+
+[My global AGENTS.md (Simplified Chinese)](profiles/liuzhihang/zh-CN/AGENTS.md) is the configuration I use day to day. It builds on Karpathy’s four principles, and I’ll keep refining it as I use it. It’s a personal setup, not a project template.
+
 ## Profile directory
 
 Select a name to read the English profile. Expand a prompt in the Install column and paste it into your project’s agent session.
