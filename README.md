@@ -11,15 +11,9 @@
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-755338?style=flat-square"></a>
 </p>
 
-## My global Codex instructions
+## Profile directory
 
-[My AGENTS.md (Simplified Chinese)](profiles/liuzhihang/zh-CN/AGENTS.md) is what I use across projects. It builds on Karpathy’s four principles and adds spec-driven development, verification, and when and how I delegate to subagents. I’ll keep refining it as I use it.
-
-To try it, review and merge the rules you want into `~/.codex/AGENTS.md` (or `$CODEX_HOME/AGENTS.md` if you use a custom Codex home). If a non-empty `AGENTS.override.md` is already active there, update that file instead. Start a new Codex session. Keep project-specific commands and constraints in the repository. [Codex guide](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
-
-## Project profiles
-
-Use the profiles below when you want instructions for one repository. Select a name to preview a profile, or expand the install prompt for the agent already running in that project.
+The first row is my global Codex setup. The other two are templates for individual projects.
 
 <table>
   <thead>
@@ -31,6 +25,19 @@ Use the profiles below when you want instructions for one repository. Select a n
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><a href="profiles/liuzhihang/en/AGENTS.md">My personal profile</a></td>
+      <td>Built on Karpathy’s four principles, with SDD, verification, and subagent guidance. I’ll keep refining it as I use it.</td>
+      <td nowrap>Codex (global)</td>
+      <td>
+        <details>
+          <summary>Global setup</summary>
+
+Review the diff, then merge the rules you want into your global Codex `AGENTS.md` (default: `~/.codex/AGENTS.md`). Use your `CODEX_HOME` directory if configured; a non-empty `AGENTS.override.md` there takes precedence. Start a new session after editing. [Codex guide](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+
+</details>
+      </td>
+    </tr>
     <tr>
       <td><a href="https://github.com/liuzhihang/open-agents-md/blob/main/profiles/andrej-karpathy/en/AGENTS.md">Andrej Karpathy</a></td>
       <td nowrap>
