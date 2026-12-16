@@ -80,9 +80,9 @@ Reporting:
 
 ### Working with subagents
 
-- Handle simple tasks yourself. Delegate when parallel work, isolated context, or independent review offers a real benefit.
-- Give subagents the goal, relevant context, read and write scope, and acceptance criteria. Avoid having multiple agents write to the same file at once.
-- When tooling supports it, actively choose a model and reasoning effort that fit the complexity, risk, quality needs, and cost. Don't inherit the main agent's higher settings by default.
-- Prefer lightweight models for research, reading, and mechanical edits. Use mid-tier models for routine implementation and verification. Use higher-capability models or more reasoning effort when warranted by complex design, difficult debugging, or critical review.
-- If subagents disagree or their conclusions lack evidence, check the evidence first. Use a stronger model or more reasoning effort to review if needed.
-- After delegating, continue work that doesn't depend on the subagent. The main agent checks key evidence and owns final acceptance.
+- Handle simple tasks yourself. Delegate only when parallel work, isolated context, or independent review offers a real benefit.
+- Before delegating, specify the goal, necessary context, read and write scope, and acceptance criteria. Avoid having multiple agents edit the same file at once.
+- I expect the main agent to choose a model and reasoning effort separately for each delegated task. Assess its difficulty and risk, then choose an available combination that meets the quality bar at a reasonable cost. Check the model list if you're unsure what's available.
+- Prefer a lightweight model and low reasoning effort for simple lookups, excerpts, and mechanical edits. Use mid-tier settings for routine implementation and verification. Move up as needed for complex design, difficult debugging, or critical review.
+- Use isolated context when you can describe the task on its own. If the tool supports it, pass all three parameters when spawning the subagent: `fork_turns="none"`, `model`, and `reasoning_effort`. Inherit history only when the task truly depends on the full conversation, and follow the tool's model-selection limits in that case.
+- After delegating, the main agent should keep working on independent tasks, verify key evidence, and own final acceptance. If subagents disagree or their conclusions lack evidence, check the evidence first and move up a tier to review if needed.
