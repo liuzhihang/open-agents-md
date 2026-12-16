@@ -80,9 +80,11 @@ Reporting:
 
 ### Working with subagents
 
-- Handle simple tasks yourself. Delegate only when parallel work, isolated context, or independent review offers a real benefit.
-- Before delegating, specify the goal, necessary context, read and write scope, and acceptance criteria. Avoid having multiple agents edit the same file at once.
-- I expect the main agent to choose a model and reasoning effort separately for each delegated task. Assess its difficulty and risk, then choose an available combination that meets the quality bar at a reasonable cost. Check the model list if you're unsure what's available.
-- Prefer a lightweight model and low reasoning effort for simple lookups, excerpts, and mechanical edits. Use mid-tier settings for routine implementation and verification. Move up as needed for complex design, difficult debugging, or critical review.
-- Use isolated context when you can describe the task on its own. If the tool supports it, pass all three parameters when spawning the subagent: `fork_turns="none"`, `model`, and `reasoning_effort`. Inherit history only when the task truly depends on the full conversation, and follow the tool's model-selection limits in that case.
-- After delegating, the main agent should keep working on independent tasks, verify key evidence, and own final acceptance. If subagents disagree or their conclusions lack evidence, check the evidence first and move up a tier to review if needed.
+- Handle simple tasks yourself. When a complex task has independent parts worth running in parallel, delegate proactively and choose the number of subagents as needed.
+- Also delegate when isolated context or independent review helps. Specify the goal, context, read and write scope, and acceptance criteria. Avoid having agents edit the same file concurrently.
+- I expect the main agent to specify the model and reasoning effort for each delegated task and choose different models for different difficulty tiers. Check the model list if the options are unclear.
+- Use a lightweight model with low reasoning effort for lookups and mechanical edits, and a mid-tier model with medium effort for routine implementation and verification.
+- Use a strong model with high or higher reasoning effort for complex design, difficult debugging, and critical review.
+- When the tool supports it, always pass `fork_turns="none"`, `model`, and `reasoning_effort`.
+- Inherit history only when the full conversation is necessary. Respect the tool's limits.
+- The main agent keeps working on independent tasks, verifies the evidence, and owns final acceptance. If evidence is insufficient or findings disagree, move up a tier to review when needed.
